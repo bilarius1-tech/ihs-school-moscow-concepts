@@ -155,7 +155,7 @@ body.menu .burger span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
 .gl{overflow:hidden;position:relative}
 .gl img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
 .gl:hover img{transform:scale(1.06)}
-.gl1{grid-column:span 2;grid-row:span 2}.gl4{grid-row:span 2}.gl6{grid-column:span 2}.gl9{grid-row:span 2}
+.gal-g{grid-auto-flow:dense}.gl1{grid-column:span 2;grid-row:span 2}.gl4{grid-row:span 2}.gl6{grid-column:span 2}.gl10{grid-column:span 2}
 
 /* контакты */
 .ct-g{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(30px,5vw,70px);align-items:center}
